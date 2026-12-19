@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light" style="color-scheme: light;"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Descomplica Celular</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&amp;family=Anton&amp;display=swap" rel="stylesheet">
+<style>
+:root{--ink:#fff;--muted:#c9d4f3;--bg:#071641;--card:rgba(255,255,255,.06);--line:rgba(232,193,93,.28);--green:#e8c15d;--tint:rgba(232,193,93,.14);--gold:#e8c15d;--navy:#101b45;--vid:#050d2b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;font-size:19px;line-height:1.6}
+[hidden]{display:none!important}
+.w{width:min(100% - 36px,1100px);margin-inline:auto}
+header{padding:22px 0 0;display:flex;align-items:center;gap:12px;font-weight:800;font-size:20px}
+header span{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:var(--tint);font-size:24px}
+section{padding:44px 0}
+h1{font-size:clamp(30px,7vw,48px);line-height:1.15;letter-spacing:-.03em;margin:0 0 16px;font-weight:800}
+h2{font-size:clamp(26px,5.5vw,36px);line-height:1.2;margin:0 0 24px;font-weight:700;letter-spacing:-.02em}
+h3{font-size:20px;line-height:1.3;margin:0;font-weight:700}
+p{margin:0 0 20px;color:var(--muted);font-size:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:14px 32px;border:0;border-radius:16px;background:var(--green);color:#fff;font:700 19px "DM Sans",system-ui,sans-serif;cursor:pointer;width:100%;text-align:center;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:#116b37}
+.btn:focus-visible,summary:focus-visible{outline:3px solid #146c43;outline-offset:4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;box-shadow:0 12px 32px rgba(23,43,61,.06)}
+.vid{position:relative;aspect-ratio:16/9;background:var(--vid);border-radius:20px;overflow:hidden;display:grid;place-items:center;text-align:center}
+.vid video{width:100%;height:100%;object-fit:contain}
+.vid img{width:100%;height:100%;object-fit:cover}
+.ph{display:grid;gap:10px;justify-items:center;padding:16px;color:#dfe9e1;font-weight:600;font-size:17px}
+.ph i{font-style:normal;display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--card);color:var(--green);font-size:26px}
+.ed{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding-top:10px}
+.ed:empty{display:none}
+.ed .btn{width:auto;min-height:44px;padding:8px 18px;font-size:16px}
+.ed .alt{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.hero .vid{margin:28px 0}
+.grid3{display:grid;gap:22px}
+.grid4{display:grid;gap:18px}
+.demo{overflow:hidden}
+.demo .vid{border-radius:0;aspect-ratio:5/7}
+.demo h3{padding:20px 22px}
+.demo .ed{padding:10px}
+.ben{padding:26px}
+.ben span{display:grid;place-items:center;width:62px;height:62px;border-radius:18px;background:var(--tint);font-size:32px;margin-bottom:18px}
+.two{display:grid;gap:28px;align-items:center}
+details{margin-bottom:14px;padding:0}
+summary{cursor:pointer;list-style:none;padding:22px 24px;font-weight:700;font-size:19px;display:flex;justify-content:space-between;gap:12px;min-height:72px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--green);font-size:22px}
+details[open] summary::after{content:"－"}
+details p{padding:0 24px;margin:0 0 22px;font-size:18px}
+.end{text-align:center;padding:52px 24px}
+#note{margin:18px auto 0;max-width:420px;font-size:17px}
+footer{background:#172b3d;color:#fffdf6;text-align:center;padding:28px 0;font-size:16px}
+@media(min-width:760px){.btn{width:auto}.grid3{grid-template-columns:repeat(3,1fr)}.grid4{grid-template-columns:repeat(4,1fr)}.two{grid-template-columns:1fr 1fr;gap:56px}.hero{max-width:820px}section{padding:72px 0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.mods,.bons{display:grid;gap:18px}.mod{padding:26px}.mod b{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--green);color:#fff;margin-bottom:14px}
+.mod ul{margin:12px 0 0;padding-left:22px;color:var(--muted);font-size:18px}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}.gal img{width:100%;aspect-ratio:5/7;object-fit:cover;border-radius:16px}
+.proofs{display:grid;gap:16px}.proofs img{width:100%;border-radius:16px}
+.plan{max-width:520px;margin-inline:auto;padding:36px 28px;text-align:center}.plan ul{list-style:none;padding:0;margin:20px 0;text-align:left}.plan li{padding:9px 0;border-bottom:1px solid var(--line);font-size:19px}.plan li::before{content:"✓ ";color:var(--green);font-weight:800}
+.price{font-size:46px;font-weight:800;margin:6px 0}.sub{font-size:16px;margin:12px 0 0}.mid{text-align:center}.mid p{max-width:640px;margin-inline:auto}
+@media(min-width:760px){.mods{grid-template-columns:repeat(2,1fr)}.bons,.proofs{grid-template-columns:repeat(3,1fr)}}
+body{background:#071641 linear-gradient(180deg,#102c9b 0,#0b2078 38%,#071641 100%) fixed;color:#fff;padding-bottom:104px}
+.btn{background:linear-gradient(#efcd72,#d6ad4a);color:var(--navy);border-radius:999px;font-weight:800}.btn:hover{background:#e8c15d}.btn:focus-visible,summary:focus-visible{outline-color:var(--gold)}
+.mod b{color:var(--navy)}.mini{width:auto;min-height:48px;padding:10px 22px;font-size:16px;white-space:nowrap}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:22px}.top b{font-size:clamp(13px,3.9vw,19px)}.top em{color:var(--gold);font-style:normal}
+.cw{padding:48px 0 8px}
+.cover{container-type:inline-size;position:relative;width:min(100%,340px);aspect-ratio:7/10;margin:0 auto;transform:rotate(-2deg);border-radius:20px;overflow:hidden;background:radial-gradient(circle at 80% 8%,#2a4fd6 0,#102c9b 30%,#071a5c 62%,#050f38 100%);border:1px solid rgba(255,255,255,.14);box-shadow:0 40px 60px -10px rgba(0,0,0,.55);padding:8cqw;display:flex;flex-direction:column}
+.rings{position:absolute;right:-14cqw;top:-4cqw;width:82cqw;height:82cqw}
+.logo{position:relative;width:11cqw;height:11cqw;display:grid;place-items:center;border:.5cqw solid #fff;border-radius:1cqw;color:#fff;font:400 6cqw Anton,sans-serif}
+.kick{position:relative;margin-top:5cqw;font-size:2.5cqw;letter-spacing:.22em;color:var(--gold);font-weight:700}
+.ct{position:relative;margin-top:3cqw;font:400 16.5cqw/.98 Anton,Impact,sans-serif;color:#fff}.ct span{display:block;color:var(--gold)}
+.note{position:absolute;right:6cqw;top:55%;transform:rotate(-4deg);background:#f0d98a;color:var(--navy);font-weight:800;font-style:italic;font-size:4.2cqw;line-height:1.2;text-align:center;padding:3.4cqw 4cqw;border-radius:1cqw;box-shadow:0 2cqw 3cqw rgba(0,0,0,.3)}
+.cd{position:relative;margin:auto 0 5cqw;font-size:3.5cqw;line-height:1.45;color:#fff;max-width:70cqw}
+.blks{display:grid;grid-template-columns:repeat(4,1fr);gap:2cqw}.blk{border:.4cqw solid rgba(255,255,255,.35);border-radius:2cqw;padding:2cqw;color:#fff}
+.blk i{display:block;font:400 6.5cqw Anton,sans-serif;color:var(--gold)}.blk span{font-size:2.5cqw;letter-spacing:.1em;font-weight:800}
+.strip{margin-top:6cqw;background:#d9b04c;color:var(--navy);text-align:center;font:400 3.3cqw Anton,sans-serif;letter-spacing:.05em;padding:3cqw 1cqw;border-radius:1cqw}
+.cf{margin-top:6cqw;font-size:2.5cqw}.cf b{display:block;letter-spacing:.2em}.cf i{color:var(--gold);font-family:Georgia,serif}
+.lead{padding:40px 0 8px}.lab{display:flex;align-items:center;gap:18px;margin-bottom:18px}.lab i{display:block;width:62px;height:4px;background:var(--gold)}.lab span{color:var(--gold);letter-spacing:.3em;font-size:15px;font-weight:700}
+.lead h1 em{color:var(--gold);font-style:normal}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#071641;padding:14px 14px calc(14px + env(safe-area-inset-bottom,0px));box-shadow:0 -10px 30px rgba(0,0,0,.35)}.bar .btn{display:flex;width:100%;max-width:640px;margin:0 auto;min-height:62px;font-size:19px}
+.price{color:var(--gold)}.tag{display:inline-block;background:var(--gold);color:var(--navy);font-weight:800;font-size:clamp(15px,4.4vw,19px);letter-spacing:.04em;padding:12px 20px;border-radius:999px;box-shadow:0 8px 22px rgba(232,193,93,.25)}a.btn{text-decoration:none}</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1198736952845234');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1198736952845234&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+<div class="w top"><b>DESCOMPLICA <em>CELULAR</em></b><a class="btn mini" data-buy href="#">Quero aprender</a></div>
+<main class="w">
+<section class="cw"><div class="cover" role="img" aria-label="Capa do curso Descomplica Celular">
+<svg class="rings" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#e8c15d" stroke-opacity=".45" stroke-width="1.4"><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="76"/><circle cx="100" cy="100" r="56"/><circle cx="100" cy="100" r="37"/></g><rect x="90" y="82" width="20" height="36" rx="4" fill="#e8c15d"/></svg>
+<div class="logo">DC</div><div class="kick">CURSO PRÁTICO</div>
+<div class="ct">DESCOMPLICA<span>CELULAR</span></div>
+<div class="note">PASSO A PASSO,<br>NO SEU RITMO</div>
+<div class="cd">Um caminho simples e calmo para usar o celular com segurança e sem depender de ninguém.</div>
+<div class="blks"><div class="blk"><i>01</i><span>LETRAS</span></div><div class="blk"><i>02</i><span>SENHAS</span></div><div class="blk"><i>03</i><span>WHATSAPP</span></div><div class="blk"><i>04</i><span>FOTOS</span></div></div>
+<div class="strip">AULAS CURTAS • NO SEU RITMO • 7 DIAS DE GARANTIA</div>
+<div class="cf"><b>DESCOMPLICA CELULAR</b><i>Curso em vídeo, passo a passo</i></div>
+</div></section>
+<section class="lead"><div class="lab"><i></i><span>CURSO PRÁTICO</span></div>
+<h1>Cansado de pedir ajuda<br><em>para usar o celular?</em></h1>
+<p>Você também pode aprender. Tenha mais liberdade para usar o seu celular e fazer as coisas por conta própria, sem pedir ajuda a todo momento.</p>
+</section>
+
+<section id="provas">
+<h2>Quem já está aprendendo</h2>
+<div class="proofs"><figure style="margin:0"><img src="depoimento1.jpeg" alt="Depoimento de aluno"></figure><figure style="margin:0"><img src="depoimento2.jpeg" alt="Depoimento de aluno"></figure><figure style="margin:0"><img src="depoimento3.jpeg" alt="Depoimento de aluno"></figure></div>
+</section>
+
+<section id="receber">
+<h2>O que você vai receber</h2>
+<div class="vid" style="margin:0 auto 32px;width:100%;max-width:360px;aspect-ratio:9/16"><iframe src="https://www.youtube.com/embed/om7KNzU0JM0?rel=0&amp;playsinline=1" title="Vídeo de apresentação do Descomplica Celular" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" style="width:100%;height:100%;border:0"></iframe></div>
+</section>
+
+<section id="planos">
+<div class="card plan">
+<h2 style="margin-bottom:8px">Descomplica Celular</h2>
+<p style="margin:0">Acesso completo, no seu ritmo</p>
+<div class="price" id="price">R$ 30,00</div>
+<p class="sub" style="margin:0 0 14px">Pagamento único</p>
+<div class="tag">ACESSO LIBERADO NO WHATSAPP</div>
+<ul><li>Todos os 5 módulos em aulas curtas</li><li>Assista no celular, computador ou TV</li><li>Quantas vezes quiser, sem pressa</li></ul>
+</div>
+</section>
+
+<section id="garantia" class="mid">
+<h2>Garantia de 7 dias</h2>
+<p>Assista às aulas com calma. Se por qualquer motivo você sentir que o curso não é para você, é só pedir o reembolso dentro de 7 dias, e devolvemos todo o valor.</p>
+</section>
+
+<section id="presente">
+<div class="card end">
+<h2>Quer ajudar seus pais ou avós?</h2>
+<p>Presenteie quem você ama com a independência de usar o celular sozinho, com segurança e sem depender de ninguém.</p>
+<a class="btn" data-buy href="#">QUERO APRENDER</a>
+</div>
+</section>
+</main>
+
+<footer><div class="w">© 2026 Descomplica Celular</div></footer>
+<script>
+const BUY_URL="https://app.zuptos.com.br/checkout/cea888a757a23393",PRICE="";
+document.querySelectorAll("[data-buy]").forEach(a=>{a.href=BUY_URL;a.target="_blank";a.rel="noopener"});
+if(PRICE){const p=document.getElementById("price");p.textContent=PRICE;p.hidden=false}
+window.addEventListener("load",()=>{document.querySelectorAll("#provas img").forEach(i=>{if(!i.naturalWidth)i.closest("figure").remove()});if(!document.querySelector("#provas figure"))document.getElementById("provas").hidden=true});
+</script>
+<div class="bar"><a class="btn" data-buy href="#">QUERO APRENDER</a></div>
+</body>
+</html>
