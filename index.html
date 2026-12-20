@@ -64,7 +64,7 @@ body{background:#071641 linear-gradient(180deg,#102c9b 0,#0b2078 38%,#071641 100
 .mod b{color:var(--navy)}.mini{width:auto;min-height:48px;padding:10px 22px;font-size:16px;white-space:nowrap}
 .top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:22px}.top b{font-size:clamp(13px,3.9vw,19px)}.top em{color:var(--gold);font-style:normal}
 .cw{padding:48px 0 8px}
-.cover{container-type:inline-size;position:relative;width:min(100%,340px);aspect-ratio:7/10;margin:0 auto;transform:rotate(-2deg);border-radius:20px;overflow:hidden;background:radial-gradient(circle at 80% 8%,#2a4fd6 0,#102c9b 30%,#071a5c 62%,#050f38 100%);border:1px solid rgba(255,255,255,.14);box-shadow:0 40px 60px -10px rgba(0,0,0,.55);padding:8cqw;display:flex;flex-direction:column}
+.cover{container-type:inline-size;position:relative;width:min(100%,340px);aspect-ratio:7/10;margin:0 auto;transform:rotate(-2deg);border-radius:20px;overflow:hidden;background:radial-gradient(circle at 80% 8%,#2a4fd6 0,#102c9b 30%,#071a5c 62%,#050f38 100%);border:1px solid rgba(255,255,255,.14);box-shadow:0 40px 60px -10px rgba(0,0,0,.55);padding:calc(min(100vw - 36px,340px)*.08);display:flex;flex-direction:column}
 .rings{position:absolute;right:-14cqw;top:-4cqw;width:82cqw;height:82cqw}
 .logo{position:relative;width:11cqw;height:11cqw;display:grid;place-items:center;border:.5cqw solid #fff;border-radius:1cqw;color:#fff;font:400 6cqw Anton,sans-serif}
 .kick{position:relative;margin-top:5cqw;font-size:2.5cqw;letter-spacing:.22em;color:var(--gold);font-weight:700}
@@ -151,12 +151,12 @@ src="https://www.facebook.com/tr?id=1198736952845234&ev=PageView&noscript=1"
 </main>
 
 <footer><div class="w">© 2026 Descomplica Celular</div></footer>
+<div class="bar"><a class="btn" data-buy href="#">QUERO APRENDER</a></div>
 <script>
-const BUY_URL="https://app.zuptos.com.br/checkout/cea888a757a23393",PRICE="";
+const BUY_URL="https://app.zuptos.com.br/checkout/1be7a79b5f93bb4d",PRICE="";
 document.querySelectorAll("[data-buy]").forEach(a=>{a.href=BUY_URL;a.target="_blank";a.rel="noopener"});
 if(PRICE){const p=document.getElementById("price");p.textContent=PRICE;p.hidden=false}
 window.addEventListener("load",()=>{document.querySelectorAll("#provas img").forEach(i=>{if(!i.naturalWidth)i.closest("figure").remove()});if(!document.querySelector("#provas figure"))document.getElementById("provas").hidden=true});
 </script>
-<div class="bar"><a class="btn" data-buy href="#">QUERO APRENDER</a></div>
 </body>
 </html>
